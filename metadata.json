@@ -1,0 +1,6 @@
+{
+  "name": "STREAMLINE – Influencer Campaign Analytics Dashboard",
+  "description": "Interactive PR & Digital Marketing influencer campaign analytics dashboard with simulated AI sentiment analysis, fake audience detection, real-time process monitoring, and printable PR reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
